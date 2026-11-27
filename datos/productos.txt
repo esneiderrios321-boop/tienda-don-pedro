@@ -1,6 +1,10 @@
 PRODUCTOS - TIENDA DON PEDRO
 
+<<<<<<< HEAD
 Leche 1L - $5.000
+=======
+Leche 1L - $5.500
+>>>>>>> precio-leche-b
 Pan tajado - $6.500
 Huevos x12 - $14.000
 Café 500g - $18.000
