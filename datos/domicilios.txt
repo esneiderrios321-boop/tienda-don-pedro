@@ -1,0 +1,5 @@
+DOMICILIOS - TIENDA DON PEDRO
+
+Barrio: El Salado - Domicilio: $3.000
+Barrio: San Javier - Domicilio: $4.000
+Barrio: La América - Domicilio: $5.000
